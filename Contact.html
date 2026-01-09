@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: azure;
+        }
+
+        .container {
+            width: 300px;
+            margin: 50px auto;
+            background-color: rgb(97, 120, 129);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+        h3{
+            text-align: left
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 1px;
+            margin-top: 5px;
+        
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background-color:rgb(76, 163, 95);
+            color: rgb(12, 2, 2);
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #50e73f;
+        
+        }
+        .radio-group {
+            margin-top: 10px;
+        }
+        .radio-group input {
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Contact Us</h2>
+    
+        <label>Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" value="siva@gmail.com">
+
+        <label>Phone</label>
+        <input type="tel" required>
+
+        <label>Subject</label>
+        <input type="text" required>
+
+        <label>Message</label>
+        <textarea rows="2" required></textarea>
+
+        <button type="submit"><h4>Submit</h4></button>
+    </form>
+
+</div>
+
+<label style="font-size: large;">Employee Type</label>
+    <div class="radio-group">
+            <input type="radio" name="employeeType" value="Salaried";">Salaried
+            <input type="radio" name="employeeType" value="Own Business">Own Business
+        </div>
+
+        <div>
+
+            <p>
+<mark>"HTML & CSS is awesome"</mark>
+            </p>
+
+        </div>
+
+<div>
+
+     <h2 style="text-align: left;">Programming Language</h2>
+
+<p>any query please click below link</p>
+ <a href="https://google.com" target="_blank">Open Google in New Tab</a>
+
+    <h3>JavaScript</h3>
+    <ul>
+        <li>Angular</li>
+        <li>React</li>
+        <li>Vue.js</li>
+    </ul>
+
+    <h3>Python</h3>
+    <ul>
+        <li>Django Framework</li>
+        <li>Flask Framework</li>
+    </ul>
+
+    <h3>Java</h3>
+    <ul>
+        <li>Spring</li>
+        <li>Maven</li>
+        <li>Hibernate</li>
+    </ul>
+
+    <h3>Database</h3>
+    <ul>
+        <li>MySQL</li>
+        <li>MongoDB</li>
+        <li>Cassandra</li>
+    </ul>
+</div>
+
+</body>
+</html>
